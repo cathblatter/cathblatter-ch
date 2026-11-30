@@ -14,12 +14,14 @@ title-block-style: none
     <img src="assets/coral-ripple.svg" alt="Coral-like logo of curves with a ripple spreading from the centre">
   </div>
   <div class="hero-text">
-    <h1>Catherine Blatter, RN, PhD</h1>
+    <h1>Catherine Blatter<span class="creds"> | RN, PhD</span></h1>
     <div class="typed-line"><span id="typed"></span><span class="cursor"></span></div>
     <p class="hero-links mt-3">
       <a href="https://github.com/cathblatter"><i class="bi bi-github"></i> GitHub</a>
       <a href="https://linkedin.com/in/cathblatter"><i class="bi bi-linkedin"></i> LinkedIn</a>
       <a href="https://mstdn.nursing.unibas.ch/@cathblatter"><i class="bi bi-mastodon"></i> Mastodon</a>
+      <a href="https://scholar.google.com/citations?user=VeFXT_8AAAAJ&amp;hl=de"><i class="bi bi-mortarboard"></i> Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-4069-7178"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff">iD</text></svg> ORCID</a>
     </p>
   </div>
 </section>
