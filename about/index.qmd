@@ -1,5 +1,8 @@
+---
+title: "About"
+---
 
-## :construction: page is under construction :construction:
+Adult surgical nurse, now health services and health workforce researcher. I turn messy hospital data into reproducible analyses, and teach teams to run them without me.
 
 ## Education
 
@@ -13,10 +16,9 @@
 
 ## Work experience
 
-- since 2020: Teaching assistant 
+- since 2020: Teaching assistant
 
 - since 2016: Research assistant  
   *University of Basel*
 
-- 2012-2016: RN in several Swiss acute care hospitals 
-
+- 2012-2016: RN in adult surgical nursing, Swiss acute care hospitals

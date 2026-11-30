@@ -41,3 +41,5 @@ vignettes/*.pdf
 # add two things to ignore for CI
 /.quarto/
 /_site/
+
+**/*.quarto_ipynb

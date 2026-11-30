@@ -3,14 +3,15 @@ project:
 
 website:
   title: "Catherine Blatter"
+  favicon: assets/logo.svg
   site-url: https://cathblatter.netlify.app
   navbar:
     title: "Catherine Blatter"
     right:
       - href: index.qmd
         text: home
-      # - href: about/
-      #   text: about
+      - href: about/index.qmd
+        text: about
       - href: listings.qmd
         text: posts
       - icon: github

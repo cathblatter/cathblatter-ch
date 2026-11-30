@@ -1,39 +1,51 @@
 ---
 title: "Catherine Blatter"
-image: cb.jpg
-about:
-  template: trestles
-  image-shape: round
-  links:
-    - text: LinkedIn
-      url: "https://linkedin.com/in/cathblatter"
-    - text: Twitter
-      icon: twitter
-      url: "https://twitter.com/cathblatter"
-    - text: Mastodon
-      icon: mastodon
-      url: "https://mstdn.nursing.unibas.ch/@cathblatter"
-    - text: GitHub
-      icon: github
-      url: "https://github.com/cathblatter"
-    # - text: CV
-    #   url: "cv.pdf"
+pagetitle: "Catherine Blatter | Health data, reproducibly"
+image: assets/cb-small.jpg
 comments: false
 toc: false
+title-block-style: none
 ---
 
-::: {.column-page}
+```{=html}
+<section class="hero">
+  <div class="hero-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="CB monogram with heartbeat line">
+      <rect x="2" y="2" width="116" height="116" rx="22" fill="#16697A"/>
+      <text x="60" y="62" text-anchor="middle" font-family="Outfit, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" fill="#fff" letter-spacing="1">CB</text>
+      <path class="ecg" pathLength="130" d="M14 88 H38 L45 74 L54 100 L63 80 L69 88 H106" fill="none" stroke="#9fe3ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="hero-text">
+    <h1>Catherine Blatter</h1>
+    <div class="typed-line"><span id="typed"></span><span class="cursor"></span></div>
+    <p class="hero-links mt-3">
+      <a href="https://github.com/cathblatter"><i class="bi bi-github"></i> GitHub</a>
+      <a href="https://linkedin.com/in/cathblatter"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://mstdn.nursing.unibas.ch/@cathblatter"><i class="bi bi-mastodon"></i> Mastodon</a>
+    </p>
+  </div>
+  <img class="hero-photo" src="assets/cb-small.jpg" alt="Portrait of Catherine Blatter">
+</section>
+<script src="assets/typed.js"></script>
+```
 
-### Hi :wave:!
+::: {.home-section}
 
-I’m a **registered-nurse-turned-data-lover** working at a Swiss university. 
-I like to build and hack **code** to make **research processes faster, less ambiguous, more reproducible** 
-and aim to provide **meaningful data insights and outputs** for use in clinical settings.     
+### About
 
-I have experience in **data preparation and analysis** in health services research (i.e., survey studies and routinely collected data from electronic health records). My latest work includes development and implementation of **analytic workflows**  for teams with a non-technical background, including but not limited to:  
+Adult surgical nurse, now health services and health workforce researcher. I turn messy hospital data into reproducible analyses, and teach teams to run them without me.
 
-  - **multilingual reporting** of study results (descriptive & bench marked)  
-  - development of several internally-used **R packages**  
-  - **data visualization** for communication with research and practice stakeholders  
-  - instruction, guidance and consultancy on **programming** and **data management**  
+### What I do
+
+- **Health services and workforce research**, informed by clinical practice
+- **Analytic workflows** that teams without a technical background can run themselves
+- **Multilingual reporting** of study results, descriptive and benchmarked
+- **R packages** for internal use that standardise recurring analyses
+- **Data visualization** for research and practice stakeholders
+- **Teaching and consulting** on programming and data management
+
+### Latest writing
+
+Notes on R, data wrangling and the occasional mishap: see the [posts](listings.qmd).
 :::

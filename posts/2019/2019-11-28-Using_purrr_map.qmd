@@ -83,7 +83,7 @@ ggplot(d, aes(x = long, y = lat, group = KTNR)) +
 
 ...It got even worse...  
 
-I did not understand why at first. After a brief online exchange in the Rladies-Slack (sidenote: fantastic place to learn! `r emo::ji("sunglasses")`), I realized that my problem is with the data: `aes(x = long, y = lat)` in my dataframe correspond to district level not cantonal level. Unfortunately, the link on the website of the Federal Office of Statistics didn't work either^[In the meantime, the package maintainer provided me with the working links:
+I did not understand why at first. After a brief online exchange in the Rladies-Slack (sidenote: fantastic place to learn! ð), I realized that my problem is with the data: `aes(x = long, y = lat)` in my dataframe correspond to district level not cantonal level. Unfortunately, the link on the website of the Federal Office of Statistics didn't work either^[In the meantime, the package maintainer provided me with the working links:
 https://www.bfs.admin.ch/bfs/fr/home/services/geostat/geodonnees-statistique-federale.html.], so what to do else?  
 
 Look at the data structure:
@@ -147,7 +147,7 @@ ggplot(cant_level, aes(x = long, y = lat, group = group)) +
 
 ```
 
-The output is what I wanted - altough we could improve it, as the lakes (which are left out in the district-level data) are not shown here...  
+The output is what I wanted - although we could improve it, as the lakes (which are left out in the district-level data) are not shown here...  
 
 *Edit:*  
 

@@ -25,7 +25,7 @@ system <- function(...) {
 system("cal")
 ```
 
-Because, why not? `r emo::ji("sunglasses")` It even goes for a whole year:  
+Because, why not? ð It even goes for a whole year:  
 
 ```{r echo=TRUE, comment=""}
 system("cal 2021")

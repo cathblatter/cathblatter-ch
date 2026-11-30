@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="CB monogram with heartbeat line">
+  <rect x="2" y="2" width="116" height="116" rx="22" fill="#16697A"/>
+  <text x="60" y="62" text-anchor="middle" font-family="Outfit, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" fill="#fff" letter-spacing="1">CB</text>
+  <path d="M14 88 H38 L45 74 L54 100 L63 80 L69 88 H106" fill="none" stroke="#9fe3ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

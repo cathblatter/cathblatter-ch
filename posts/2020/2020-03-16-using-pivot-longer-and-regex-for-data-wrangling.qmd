@@ -34,7 +34,7 @@ patient_data
 
 ```
 
-Patient No. 3 died in his first hospitatisation, so the following variables are listed `NA`.  
+Patient No. 3 died in his first hospitalisation, so the following variables are listed `NA`.  
 
 For some analysis, this data structure would work ok, but for your specific questions 
 you need to switch the unit of analysis to "hospitalisation" instead of "patient". 
@@ -132,7 +132,7 @@ patient_data %>%
 
 # Comment
 
-I wrote this blogpost after after solving exactly this issue with a real dataset for a colleague.  
+I wrote this blogpost after solving exactly this issue with a real dataset for a colleague.  
 My work as a research programmer allows me to dive into data wrangling problems on a regular basis. 
 As I learned most of my R skills from other blogposts from the fantastic R community, I 
 started to write up some of the problems I encountered for others.  I also use my 

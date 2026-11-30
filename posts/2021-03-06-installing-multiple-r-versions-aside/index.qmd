@@ -15,7 +15,7 @@ set it up - how would I be able to 'switch' back to an older version of R?
 
 - I recently took a Intro-to-Python-course and stumbled upon [{venv}](https://docs.python.org/3/tutorial/venv.html). 
 I was amazed to learn that in Python all previous versions stay available, so 
-I could easily choose the version for a new virtual environment `r emo::ji("bulb")`
+I could easily choose the version for a new virtual environment ð¡
 
 # How it started
 
@@ -28,7 +28,7 @@ remove the previous version (noted [here](https://cran.r-project.org/doc/manuals
 - I briefly played with the idea that instead I could unpack the `.tar.gz`-files 
 and build from source as noted [here](https://rud.is/rswitch/guide/) - while I was finally 
 able to run all steps (something alongside `./configure make ` etc) the version I installed was not placed in `~/Library/Frameworks/R.frameworks/` 
-but remained in `/usr/local/bin/R`  `r emo::ji("weary")` 
+but remained in `/usr/local/bin/R`  ð© 
 Not confident about meddling too much there another round of google was on.  
 
 - I finally came across this answer on SO: https://stackoverflow.com/a/66155919 - 
@@ -48,7 +48,7 @@ Entering `sudo`-mode I got prompted for the admin password.
 
 3. Open the package installer and follow the GUI-prompts as usual  
 
-4. Check with RSwitch - the new (and the old versions) should be there `r emo::ji("party")`
+4. Check with RSwitch - the new (and the old versions) should be there ð¥³
 
 ## Note
 
@@ -57,13 +57,13 @@ explicitly will hopefully save me time in the future. It took me repeated google
 in trying to understand the official R-docs and I was very grateful for the SO-answer - maybe 
 another person might profit from this post as well - if so consider letting me know e.g. by  [tweet](https://twitter.com/cathblatter). 
 
-`r emo::ji("warning")` A note of caution: I do not fully understand what is really happening with the commands 
+â ï¸ A note of caution: I do not fully understand what is really happening with the commands 
 above under the hood and I cannot be held responsible for whatever happens on your 
 machine if you follow these steps.  
 They worked out on my computer(s) but for inquiries about what is really happening 
 in the background consider following the official docs or ask on Stackoverflow!  
 
-`r emo::ji("computer")` Apple Mac OS X High Sierra.  
+ð» Apple Mac OS X High Sierra.  
 
 
 
