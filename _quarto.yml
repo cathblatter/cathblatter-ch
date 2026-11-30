@@ -8,6 +8,7 @@ website:
   title: "Catherine Blatter"
   favicon: assets/logo.svg
   site-url: https://cathblatter.netlify.app
+  draft-mode: gone
   open-graph: true
   twitter-card:
     card-style: summary_large_image

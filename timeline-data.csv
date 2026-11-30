@@ -1,0 +1,45 @@
+"branch","date","label","url","short","upcoming","tag"
+"main",2012.5,"Registered nurse, general & thoracic surgery - University Hospital Basel",,"RN, USB",FALSE,
+"main",2014.5,"Registered nurse, medical & surgical units - Careanesth AG",,"RN, Careanesth",FALSE,
+"main",2016.5,"Research assistant, Institute of Nursing Science - REDCap, statistics team",,"Research assistant",FALSE,
+"main",2020.5,"PhD student & research assistant - led the STARFISH study",,"PhD student",FALSE,
+"main",2025.3,"Postdoc & scientific collaborator - Institute of Nursing Science",,"Postdoc",FALSE,
+"main",2025.6,"Nursing data scientist - University Hospital Basel",,"Nursing data scientist",FALSE,"HEAD"
+"education",2012.4,"Diploma in Nursing (RN) - BZG Bildungszentrum Gesundheit Basel",,"Diploma in Nursing",FALSE,
+"education",2019.5,"MSc in Nursing, summa cum laude - RANCARE guideline","https://doi.org/10.1002/nur.22103","MSc, summa cum laude",FALSE,"summa cum laude"
+"education",2024.5,"Research Ethics & GCP course, investigator level",,"GCP (investigator)",FALSE,
+"education",2025.4,"PhD in Nursing Science, summa cum laude - STARFISH thesis",,"PhD, summa cum laude",FALSE,"summa cum laude"
+"education",2025.5,"Research Ethics & GCP course, sponsor-investigator level",,"GCP (sponsor-inv.)",FALSE,
+"education",2026.5,"SEDA certificate 'Supporting Learning' (in progress)",,"SEDA (in progress)",TRUE,
+"teaching",2020.9,"Scientific writing (5 ECTS) - teaching assistant",,"Scientific writing",FALSE,
+"teaching",2021.3,"Statistical Methods II & quality of care data - TA & lecturer",,"Statistics II",FALSE,
+"teaching",2021.8,"Statistical Methods I & multilevel analysis - TA & lecturer",,"Statistics I",FALSE,
+"teaching",2025.7,"Teaching Excellence Awards - nominated",,"Award nomination",FALSE,"nominated"
+"publications",2018.5,"In-hospital adverse events: a scoping review (BMC HSR)","https://doi.org/10.1186/s12913-018-3335-z","In-hospital adverse events: a scoping review (BMC HSR)",FALSE,
+"publications",2019.3,"Adherence to the WHO surgical safety checklist (Patient Safety in Surgery)","https://doi.org/10.1186/s13037-019-0194-4","Adherence to the WHO surgical safety checklist (Patient Safety in Surgery)",FALSE,
+"publications",2019.6,"Nationale Qualitaetsindikatoren in Pflegeheimen (Z Gerontol Geriatr)","https://doi.org/10.1007/s00391-019-01583-7","Nationale Qualitaetsindikatoren in Pflegeheimen (Z Gerontol Geriatr)",FALSE,
+"publications",2020.9,"Nursing home quality indicators: variability & reliability (IJERPH)","https://doi.org/10.3390/ijerph17249249","Nursing home quality indicators: variability & reliability (IJERPH)",FALSE,
+"publications",2021.2,"eHealth literacy in systemic sclerosis (RMD Open)","https://doi.org/10.1136/rmdopen-2021-001783","eHealth literacy in systemic sclerosis (RMD Open)",FALSE,
+"publications",2021.6,"The RANCARE guideline (Research in Nursing & Health)","https://doi.org/10.1002/nur.22103","The RANCARE guideline (Research in Nursing & Health)",FALSE,"first author"
+"publications",2023.2,"PACIC and quality of life in systemic sclerosis (Orphanet J Rare Dis)","https://doi.org/10.1186/s13023-022-02604-2","PACIC and quality of life in systemic sclerosis (Orphanet J Rare Dis)",FALSE,
+"publications",2023.4,"Fidelity in hybrid trials: simulation study (BMC Med Res Methodol)","https://doi.org/10.1186/s12874-023-01943-3","Fidelity in hybrid trials: simulation study (BMC Med Res Methodol)",FALSE,
+"publications",2024.1,"Nursing home staffing & resident safety: review of reviews (IJNS)","https://doi.org/10.1016/j.ijnurstu.2023.104641","Nursing home staffing & resident safety: review of reviews (IJNS)",FALSE,"first author"
+"publications",2024.5,"Structural & process factors and pain in nursing homes (J Adv Nurs)","https://doi.org/10.1111/jan.16567","Structural & process factors and pain in nursing homes (J Adv Nurs)",FALSE,
+"publications",2025.4,"Daily staffing trends in Swiss long-term care (IJNS Advances)","https://doi.org/10.1016/j.ijnsa.2025.100395","Daily staffing trends in Swiss long-term care (IJNS Advances)",FALSE,"first author"
+"publications",2026.1,"Staffing patterns & pressure injury incidence (JAMDA)","https://doi.org/10.1016/j.jamda.2025.106025","Staffing patterns & pressure injury incidence (JAMDA)",FALSE,"first author"
+"publications",2026.5,"ABCDEF bundle non-adherence as missed care in ICU (IJNS)","https://doi.org/10.1016/j.ijnurstu.2026.105646","ABCDEF bundle non-adherence as missed care in ICU (IJNS)",FALSE,"first author"
+"software",2019.2,"swissNHQI - harmonise RAI-NH, BESA and Plaisir/Plex exports",,"swissNHQI",FALSE,
+"software",2019.4,"Shurp2018 - reporting functions for SHURP 2018",,"Shurp2018",FALSE,
+"software",2022.5,"Instools - helper functions for health services research",,"Instools",FALSE,
+"software",2023.4,"Fidelitysim - fidelity patterns in cluster-randomised trial simulations","https://doi.org/10.5281/zenodo.7937508","Fidelitysim",FALSE,
+"software",2025.4,"Starfish - internal helpers for the STARFISH study",,"Starfish",FALSE,
+"software",2026.6,"Honupsy","https://doi.org/10.5281/zenodo.21860224","Honupsy",FALSE,"latest"
+"talks",2018.6,"National quality indicators for Swiss nursing homes - Rome",,"Rome",FALSE,
+"talks",2025.4,"Staffing trends in a Swiss LTC facility - Berlin",,"Berlin",FALSE,
+"talks",2025.5,"ABCDEF-Bundle data and missed care - Luzern (invited)",,"Luzern",FALSE,
+"talks",2027.3,"Vom pflegerischen Assessment zum p-Wert - Freiburg (invited)",,"Freiburg",TRUE,"upcoming"
+"service",2009.7,"Swiss Nurses Association (SBK)",,"SBK",FALSE,
+"service",2016.5,"Swiss Association for Nursing Science (VPF)",,"VPF",FALSE,
+"service",2022.5,"Society of Research Software Engineering",,"RSE",FALSE,
+"service",2024.5,"Ad-hoc peer reviewer: IJNS, JAMDA, BMC journals and more",,"Peer review",FALSE,
+"service",2026.5,"Guest editor, Frontiers in Health Services",,"Guest editor",FALSE,
