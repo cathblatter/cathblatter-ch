@@ -1,6 +1,6 @@
 ---
 title: "Catherine Blatter"
-pagetitle: "Catherine Blatter | Health data, reproducibly"
+pagetitle: "Catherine Blatter | Nursing and health data analytics"
 image: assets/coral-preview.png
 comments: false
 toc: false
@@ -14,7 +14,7 @@ title-block-style: none
     <img src="assets/coral-ripple.svg" alt="Coral-like logo of curves with a ripple spreading from the centre">
   </div>
   <div class="hero-text">
-    <h1>Catherine Blatter</h1>
+    <h1>Catherine Blatter, RN, PhD</h1>
     <div class="typed-line"><span id="typed"></span><span class="cursor"></span></div>
     <p class="hero-links mt-3">
       <a href="https://github.com/cathblatter"><i class="bi bi-github"></i> GitHub</a>
@@ -30,7 +30,7 @@ title-block-style: none
 
 ### About
 
-Adult surgical nurse, now health services and health workforce researcher. I turn messy hospital data into reproducible analyses, and teach teams to run them without me.
+Trained as an adult surgical nurse, now a health services and nursing workforce researcher. I turn messy data into reproducible analyses and enable teams to re-use them without me. 
 
 ### What I do
 
@@ -40,4 +40,7 @@ Adult surgical nurse, now health services and health workforce researcher. I tur
 - **R packages** for internal use that standardise recurring analyses
 - **Data visualization** for research and practice stakeholders
 - **Teaching and consulting** on programming and data management
+- **Data engineering pipelines** in R or Python for reportings
+- **Simple web apps** for data exploration and to facilitate clinical workflows
+
 :::
