@@ -4,7 +4,8 @@
 
   var phrases = [
     "registered nurse turned data wrangler",
-    "making research reproducible"
+    "making research reproducible",
+    "use data to inform clinical practice"
   ];
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
