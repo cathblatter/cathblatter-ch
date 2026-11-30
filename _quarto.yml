@@ -1,18 +1,24 @@
 project:
   type: website
+  render:
+    - index.qmd
+    - about/index.qmd
 
 website:
   title: "Catherine Blatter"
+  favicon: assets/logo.svg
   site-url: https://cathblatter.netlify.app
+  draft-mode: gone
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   navbar:
     title: "Catherine Blatter"
     right:
       - href: index.qmd
         text: home
-      # - href: about/
-      #   text: about
-      - href: listings.qmd
-        text: posts
+      - href: about/index.qmd
+        text: about
       - icon: github
         href: https://github.com/cathblatter
       - icon: mastodon

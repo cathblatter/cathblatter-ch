@@ -1,1 +1,90 @@
-/* css styles */
+/* Hero */
+.hero { display: flex; align-items: center; gap: 2.5rem; padding: 2rem 0; flex-wrap: wrap; }
+.hero-logo {
+  width: 340px;
+  max-width: 100%;
+  flex: none;
+}
+
+.hero-logo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.hero-text h1 { font-family: "Outfit", sans-serif; font-weight: 700; font-size: 2.8rem; margin: 0 0 .4rem; }
+.typed-line { font-family: "IBM Plex Mono", monospace; font-size: 1.1rem; color: #16697A; min-height: 1.6em; }
+.typed-line::before { content: "> "; opacity: .6; }
+.cursor { display: inline-block; width: .55ch; height: 1.1em; vertical-align: text-bottom;
+  background: #16697A; margin-left: 2px; animation: blink 1s steps(1) infinite; }
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.hero-links a { margin-right: 1rem; font-size: .95rem; }
+
+/* Sections */
+.home-section h3 { font-family: "Outfit", sans-serif; border-bottom: 1px solid #dee2e6; padding-bottom: .3rem; margin-top: 2rem; }
+.aside { color: #868e96; font-size: .85rem; font-style: italic; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { animation: none; }
+}
+@media (max-width: 700px) {
+  .hero-text h1 { font-size: 2.2rem; }
+}
+
+/* Background coral */
+.coral-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url(assets/coral-background.svg) center / min(120vw, 1400px) no-repeat;
+  opacity: .2;
+  pointer-events: none;
+}
+
+/* Translucent panel so the coral shows strongest left and right of the text */
+body:has(.coral-bg) #quarto-document-content {
+  background: rgba(255, 255, 255, .6);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+  .coral-bg {
+    display: none;
+  }
+}
+/* Home page fixes */
+#title-block-header { display: none; }
+.hero { flex-wrap: nowrap; }
+.hero-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.hero-links a { color: #16697A; text-decoration: none; border-bottom: 1px solid transparent; }
+.hero-links a:hover { border-bottom-color: #16697A; }
+@media (max-width: 700px) {
+  .hero { flex-wrap: wrap; }
+}
+
+/* About timeline */
+.tl-pills { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 .5rem; }
+.tl-pill { font: 600 .8rem "Helvetica Neue", Arial, sans-serif; padding: .15rem .7rem; border-radius: 99px;
+  border: 2px solid var(--c); color: var(--c); background: #fff; cursor: pointer; }
+.tl-pill:hover { background: color-mix(in srgb, var(--c) 12%, #fff); }
+.tl-pill.on { background: var(--c); color: #fff; }
+.tl-status { font-size: .85rem; color: #868e96; margin: 0 0 .75rem; min-height: 1.3em; }
+.tl svg { width: 100%; height: auto; display: block; }
+.tl-commit text { fill: #333; }
+.tl-commit a { text-decoration: none; }
+.tl-commit a:hover text { text-decoration: underline; }
+.tl-year { fill: #999; }
+.tl-lane { cursor: pointer; }
+.tl-lane, .tl-commit { transition: opacity .2s; }
+.tl-dim { opacity: .13; }
+@media (prefers-reduced-motion: reduce) { .tl-lane, .tl-commit { transition: none; } }
+.tl-scroll { overflow-x: auto; padding-bottom: .5rem; }
+.tl-horizontal svg { height: auto; }
+.tl-horizontal .tl-commit text { dominant-baseline: auto; }

@@ -41,3 +41,11 @@ vignettes/*.pdf
 # add two things to ignore for CI
 /.quarto/
 /_site/
+
+**/*.quarto_ipynb
+
+# macOS
+.DS_Store
+
+# local drafts, not part of the site
+/_drafts/

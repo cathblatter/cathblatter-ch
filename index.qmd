@@ -1,39 +1,46 @@
 ---
 title: "Catherine Blatter"
-image: cb.jpg
-about:
-  template: trestles
-  image-shape: round
-  links:
-    - text: LinkedIn
-      url: "https://linkedin.com/in/cathblatter"
-    - text: Twitter
-      icon: twitter
-      url: "https://twitter.com/cathblatter"
-    - text: Mastodon
-      icon: mastodon
-      url: "https://mstdn.nursing.unibas.ch/@cathblatter"
-    - text: GitHub
-      icon: github
-      url: "https://github.com/cathblatter"
-    # - text: CV
-    #   url: "cv.pdf"
+pagetitle: "Catherine Blatter | Nursing and health data analytics"
+image: assets/coral-preview.png
 comments: false
 toc: false
+title-block-style: none
 ---
 
-::: {.column-page}
+```{=html}
+<div class="coral-bg" aria-hidden="true"></div>
+<section class="hero">
+  <div class="hero-logo">
+    <img src="assets/coral-ripple.svg" alt="Coral-like logo of curves with a ripple spreading from the centre">
+  </div>
+  <div class="hero-text">
+    <h1>Catherine Blatter, RN, PhD</h1>
+    <div class="typed-line"><span id="typed"></span><span class="cursor"></span></div>
+    <p class="hero-links mt-3">
+      <a href="https://github.com/cathblatter"><i class="bi bi-github"></i> GitHub</a>
+      <a href="https://linkedin.com/in/cathblatter"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://mstdn.nursing.unibas.ch/@cathblatter"><i class="bi bi-mastodon"></i> Mastodon</a>
+    </p>
+  </div>
+</section>
+<script src="assets/typed.js"></script>
+```
 
-### Hi :wave:!
+::: {.home-section}
 
-I’m a **registered-nurse-turned-data-lover** working at a Swiss university. 
-I like to build and hack **code** to make **research processes faster, less ambiguous, more reproducible** 
-and aim to provide **meaningful data insights and outputs** for use in clinical settings.     
+### About
 
-I have experience in **data preparation and analysis** in health services research (i.e., survey studies and routinely collected data from electronic health records). My latest work includes development and implementation of **analytic workflows**  for teams with a non-technical background, including but not limited to:  
+Trained as an adult surgical nurse, now a health services and nursing workforce researcher. I turn messy data into reproducible analyses and enable teams to re-use them without me. 
 
-  - **multilingual reporting** of study results (descriptive & bench marked)  
-  - development of several internally-used **R packages**  
-  - **data visualization** for communication with research and practice stakeholders  
-  - instruction, guidance and consultancy on **programming** and **data management**  
+### What I do
+
+- **Health services and workforce research**, informed by clinical practice
+- **Analytic workflows** that teams without a technical background can run themselves
+- **Multilingual reporting** of study results, descriptive and benchmarked
+- **R packages** for internal use that standardise recurring analyses
+- **Data visualization** for research and practice stakeholders
+- **Teaching and consulting** on programming and data management
+- **Data engineering pipelines** in R or Python for reportings
+- **Simple web apps** for data exploration and to facilitate clinical workflows
+
 :::
