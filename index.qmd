@@ -32,17 +32,25 @@ title-block-style: none
 
 ### About
 
-Trained as an adult surgical nurse, now a health services and nursing workforce researcher. I turn messy data into reproducible analyses and enable teams to re-use them without me. 
+I trained as an adult surgical nurse, and my research questions come from clinical practice: how staffing relates to safety, and what routine data can tell us about missed care. I am a researcher at heart and a coffee addict by habit - all in all a true and data enthusiast. Give me a messy dataset and an open question, and I will happily follow it until it turns into an answer that is reproducible and useful to clinical practice. Today I work as a data scientist at University Hospital Basel and as a postdoc at the University of Basel.
 
 ### What I do
 
+**Research**
+
 - **Health services and workforce research**, informed by clinical practice
-- **Analytic workflows** that teams without a technical background can run themselves
+- **Study design, analysis and writing** for peer-reviewed publication
+- **Teaching and consulting** on statistics, programming and data management
+
+**Data**
+
+- **Analytic workflows and data pipelines** in R or Python that teams without a technical background can run themselves
+- **R packages** that standardise recurring analyses
 - **Multilingual reporting** of study results, descriptive and benchmarked
-- **R packages** for internal use that standardise recurring analyses
-- **Data visualization** for research and practice stakeholders
-- **Teaching and consulting** on programming and data management
-- **Data engineering pipelines** in R or Python for reportings
-- **Simple web apps** for data exploration and to facilitate clinical workflows
+- **Data visualization and simple web apps** to explore data and support clinical workflows
+
+**Coffee**
+- anytime anywhere :)
+
 
 :::
