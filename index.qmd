@@ -1,5 +1,5 @@
 ---
-title: "Catherine Blatter"
+title: "Catherine Blatter | RN, PhD"
 pagetitle: "Catherine Blatter | Nursing and health data analytics"
 image: assets/coral-preview.png
 comments: false
