@@ -49,8 +49,4 @@ I trained as an adult surgical nurse, and my research questions come from clinic
 - **Multilingual reporting** of study results, descriptive and benchmarked
 - **Data visualization and simple web apps** to explore data and support clinical workflows
 
-**Coffee**
-- anytime anywhere :)
-
-
 :::
