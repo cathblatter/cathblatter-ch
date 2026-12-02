@@ -32,7 +32,7 @@ title-block-style: none
 
 ### About
 
-I trained as an adult surgical nurse, and my research questions come from clinical practice: how staffing relates to safety, and what routine data can tell us about missed care. I am a researcher at heart and a coffee addict by habit - all in all a true and data enthusiast. Give me a messy dataset and an open question, and I will happily follow it until it turns into an answer that is reproducible and useful to clinical practice. Today I work as a data scientist at University Hospital Basel and as a postdoc at the University of Basel.
+I trained as an adult surgical nurse, and my research questions come from clinical practice: how staffing relates to safety, and what routine data can tell us about missed care. I am a researcher and data enthusiast at heart and a coffee addict by habit. Give me a messy dataset and an open question, and I will happily follow it until it turns into an answer that is reproducible and useful to clinical practice. Today I work as a data scientist at University Hospital Basel and as a postdoc at the University of Basel.
 
 ### What I do
 
